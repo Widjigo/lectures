@@ -20,9 +20,11 @@ const books = [
     author: "Sophie Lalonde-Roux",
     year: 2024,
     description: "Loup-Antoine, un jeune adulte désœuvré et en proie à des problèmes de dépendance, est mis dehors par sa mère dans une tentative désespérée de le pousser à se prendre en main. Livré à lui-même dans les rues de Montréal, il trouve secours en renouant avec son ami Étienne, un étudiant en médecine qui tente de l’aider tout en devenant, paradoxalement, son partenaire de consommation. Leurs retrouvailles prennent rapidement des airs d’idylle amoureuse, mais le mal-être profond et la tendance à l’excès de Loup-Antoine condamnent cette relation au naufrage. Son seul espoir est de partir loin de ce qui le fait souffrir. (Les Libraires)",
-    review: "Ma critique du livre.",
-    quote: "Citation du livre.",
-    mainImage: "assets/book-2.jpg",
+    review: `Cette critique découle du livre audio. 
+\n Une histoire courte, à l'écriture accessible, permettant de faire vibrer les émotions et le vécu du personnage principal. L'oeuvre a su nous donner à lire des personnages vraisemblables et nuancés, que ce soit Lou, sa mère ou Étienne. Mon principal bémol, outre quelques maladresses souvent vues dans les premiers romans, est que Nathaniel n'ait pas été aussi chanceux que les autres personnages et servent plutôt à une figure du ''sauveur'' et manque de nuance et de profondeur.
+\n Une mention spéciale à la présence des intervenants de la santé qui adoptent des positions de bienveillance, rarement rencontrées dans les oeuvres littéraires, par rapport à la dépendance et la santé mentale de Lou. `,
+    quote: "Le temps passe et je regarde les minutes aller et venir, incessamment jusqu'à ce que ce soit trop, trop dur de voir les heures avancer sans rien pouvoir faire, sans pouvoir les arrêter, juste un moment, juste le temps de me relever.",
+    mainImage: "assets/poudreuse.png",
     secondaryImage: "assets/poudreuse.jpg",
     link: "https://www.leslibraires.ca/livres/poudreuse-sophie-lalonde-roux-9782895024880.html",
   },
