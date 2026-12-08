@@ -1,0 +1,23 @@
+{
+  "name": "lecturesdumonde",
+  "version": "1.0.0",
+  "description": "Carte de lecture du monde.",
+  "homepage": "https://github.com/Widjigo/LecturesDuMonde#readme",
+  "bugs": {
+    "url": "https://github.com/Widjigo/LecturesDuMonde/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Widjigo/LecturesDuMonde.git"
+  },
+  "license": "ISC",
+  "author": "EmmanuelleLatendresse",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "sqlite3": "^6.0.1"
+  }
+}
